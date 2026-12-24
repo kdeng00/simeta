@@ -7,7 +7,7 @@ license = "MIT"
 rust-version = "1.101.0"
 
 [dependencies]
-lofty = { version = "0.25.5" }
+lofty = { version = "0.26.0" }
 imghdr = { version = "0.7.0" }
 infer = { version = "0.22.0" }
 rand = { version = "0.10.4" }
